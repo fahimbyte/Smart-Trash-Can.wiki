@@ -1,0 +1,9 @@
+- Reviewed the in progress tasks with Professor Fund. 
+- Learned how to keep create issues for progress made on each task. 
+- Milestone setup needs to be fixed 
+- https://github.com/f-0-o/Smart-Trash-Can/issues/12 (should take two hours) @Fahim
+- Take an hour to complete stub functions for @amolak and @fahim 
+- issue #4 should be completed to take about three hour @Fahim
+- issue #33 should take about three hours @Amolak 
+- issue #38 should take about an hour @Amolak 
+- issue 28 should take 10 minutes @Fahim
